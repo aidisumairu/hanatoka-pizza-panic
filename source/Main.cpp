@@ -16,8 +16,8 @@ namespace
 		title.mInfo.mOrganization = "Hanatoka";
 		title.mInfo.mFolderName = "pizza-panic";
 		title.mInfo.mVersion = "0.1.0";
-		title.mInfo.mImageWidth = 800;		// shortcut: a guess until the inventory (P1) reads the original's display mode
-		title.mInfo.mImageHeight = 600;
+		title.mInfo.mImageWidth = 640;		// the original's display mode, 640x480 at 16 bits (docs/games/pizza-panic.md)
+		title.mInfo.mImageHeight = 480;
 		title.mVersions.push_back({ "1.02", {
 			{ "Maps/Level01", "01e0899e8b857b1bbd0f93aa654be8fa78c22ff1" },
 			{ "wordlist.txt", "07678096737c0542c0fd9edc0ec16fbddf92f5ad" } }, {
