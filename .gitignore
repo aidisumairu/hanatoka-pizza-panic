@@ -1,0 +1,17 @@
+# Never commit the game's files or anything generated from them (the player brings their own copy)
+*.exe
+*.dll
+*.gfx
+*.ogg
+*.oxm
+*.gif
+/Maps/
+/Graphics/
+/TileSets/
+/Audio/
+wordlist.txt
+
+# Build outputs
+/build/
+/out/
+/user/
