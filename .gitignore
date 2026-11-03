@@ -15,3 +15,6 @@ wordlist.txt
 /build/
 /out/
 /user/
+
+# The touch controls' preview: a mock-up over the game's own art (kept locally, not committed)
+source/pizzapanic_touch_ui/preview_ingame.png
