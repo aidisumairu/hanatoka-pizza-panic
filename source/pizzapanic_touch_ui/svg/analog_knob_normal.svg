@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256"><defs>
+  <radialGradient id="body" cx=".45" cy=".35" r=".75">
+    <stop offset="0" stop-color="#ffb27a" stop-opacity="1.0"/>
+    <stop offset=".55" stop-color="#f0662e" stop-opacity="1.0"/>
+    <stop offset="1" stop-color="#a8300c" stop-opacity="1"/>
+  </radialGradient>
+  <linearGradient id="rim" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#ffffff"/>
+    <stop offset=".5" stop-color="#cfcfcf"/>
+    <stop offset="1" stop-color="#8e8e8e"/>
+  </linearGradient>
+  <linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#ffffff" stop-opacity="0.75"/>
+    <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="yel" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#fffbb0"/><stop offset=".45" stop-color="#fff04a"/><stop offset="1" stop-color="#f2b400"/>
+  </linearGradient>
+  <radialGradient id="inshadow" cx=".5" cy=".5" r=".5">
+    <stop offset=".75" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.2"/>
+  </radialGradient>
+  <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="6"/></filter>
+</defs><g transform="translate(128.0,128.0) scale(1.0) translate(-128.0,-128.0)">
+  <circle cx="128.0" cy="137.0" r="98" fill="#000" opacity=".35" filter="url(#shadow)"/>
+  <circle cx="128.0" cy="128.0" r="98" fill="url(#rim)" stroke="#2b1606" stroke-opacity=".55" stroke-width="3"/>
+  <circle cx="128.0" cy="128.0" r="87" fill="#3a3a3a" opacity=".45"/>
+  <circle cx="128.0" cy="128.0" r="86" fill="url(#body)"/>
+  <circle cx="128.0" cy="128.0" r="86" fill="url(#inshadow)"/>
+  <g transform="translate(0,0)">
+  <circle cx="128.0" cy="128.0" r="84" fill="#d8922e" stroke="#7a4410" stroke-width="3"/>
+  <circle cx="128.0" cy="128.0" r="72" fill="#d8401a"/>
+  <path d="M62.0,128.0 Q58.0,88.0 88.0,64.0 Q128.0,56.0 168.0,62.0 Q198.0,90.0 196.0,132.0
+           Q194.0,172.0 166.0,192.0 Q128.0,198.0 86.0,192.0 Q60.0,168.0 62.0,128.0 Z" fill="#ffcf4a"/>
+  <circle cx="98.0" cy="104.0" r="13" fill="#c42a1a" stroke="#7a1208" stroke-width="2.5"/><circle cx="94.0" cy="100.0" r="4" fill="#ff8a6a" opacity=".7"/><circle cx="152.0" cy="94.0" r="13" fill="#c42a1a" stroke="#7a1208" stroke-width="2.5"/><circle cx="148.0" cy="90.0" r="4" fill="#ff8a6a" opacity=".7"/><circle cx="124.0" cy="136.0" r="13" fill="#c42a1a" stroke="#7a1208" stroke-width="2.5"/><circle cx="120.0" cy="132.0" r="4" fill="#ff8a6a" opacity=".7"/><circle cx="164.0" cy="144.0" r="13" fill="#c42a1a" stroke="#7a1208" stroke-width="2.5"/><circle cx="160.0" cy="140.0" r="4" fill="#ff8a6a" opacity=".7"/><circle cx="98.0" cy="158.0" r="13" fill="#c42a1a" stroke="#7a1208" stroke-width="2.5"/><circle cx="94.0" cy="154.0" r="4" fill="#ff8a6a" opacity=".7"/><circle cx="142.0" cy="172.0" r="13" fill="#c42a1a" stroke="#7a1208" stroke-width="2.5"/><circle cx="138.0" cy="168.0" r="4" fill="#ff8a6a" opacity=".7"/><circle cx="122.0" cy="84.0" r="13" fill="#c42a1a" stroke="#7a1208" stroke-width="2.5"/><circle cx="118.0" cy="80.0" r="4" fill="#ff8a6a" opacity=".7"/><path transform="translate(138.0,106.0) rotate(20)" d="M-6,2 Q0,-6 6,2" fill="none" stroke="#2f9a2a" stroke-width="4.5" stroke-linecap="round"/><path transform="translate(78.0,126.0) rotate(110)" d="M-6,2 Q0,-6 6,2" fill="none" stroke="#2f9a2a" stroke-width="4.5" stroke-linecap="round"/><path transform="translate(180.0,120.0) rotate(70)" d="M-6,2 Q0,-6 6,2" fill="none" stroke="#2f9a2a" stroke-width="4.5" stroke-linecap="round"/><path transform="translate(108.0,178.0) rotate(160)" d="M-6,2 Q0,-6 6,2" fill="none" stroke="#2f9a2a" stroke-width="4.5" stroke-linecap="round"/><path transform="translate(168.0,174.0) rotate(30)" d="M-6,2 Q0,-6 6,2" fill="none" stroke="#2f9a2a" stroke-width="4.5" stroke-linecap="round"/><path transform="translate(84.0,80.0) rotate(140)" d="M-6,2 Q0,-6 6,2" fill="none" stroke="#2f9a2a" stroke-width="4.5" stroke-linecap="round"/><path transform="translate(180.0,82.0) rotate(90)" d="M-6,2 Q0,-6 6,2" fill="none" stroke="#2f9a2a" stroke-width="4.5" stroke-linecap="round"/><path transform="translate(114.0,68.0) rotate(10)" d="M-6,2 Q0,-6 6,2" fill="none" stroke="#2f9a2a" stroke-width="4.5" stroke-linecap="round"/>
+  <ellipse cx="128.0" cy="91.9" rx="53.3" ry="29.2" fill="url(#gloss)"/>
+</g></g></svg>

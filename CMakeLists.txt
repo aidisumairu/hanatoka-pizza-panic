@@ -28,4 +28,6 @@ hanatoka_add_game(hanatoka_pizzapanic
 	SOURCES source/Main.cpp
 	WIN32)		# no console window for players (a terminal that starts it still gets the log)
 target_link_libraries(hanatoka_pizzapanic PRIVATE hanatoka::pizzapanic_game)
+hanatoka_embed_touch_art(hanatoka_pizzapanic source/pizzapanic_touch_ui/svg		# the touch controls' art (the user's own; generate_assets.py beside it)
+	NAMES analog_base analog_knob btn_jump btn_pause)
 hanatoka_package_game(hanatoka_pizzapanic)		# the player package: cpack --config build/<preset>/CPackConfig.cmake -C Release (Windows zip, Linux AppImage; Android: --target apk)

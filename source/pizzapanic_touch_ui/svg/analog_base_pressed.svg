@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512"><defs>
+  <radialGradient id="body" cx=".45" cy=".55" r=".75">
+    <stop offset="0" stop-color="#659dd1" stop-opacity="0.78"/>
+    <stop offset=".55" stop-color="#1962be" stop-opacity="0.78"/>
+    <stop offset="1" stop-color="#082771" stop-opacity="0.88"/>
+  </radialGradient>
+  <linearGradient id="rim" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#bdbdbd"/>
+    <stop offset=".5" stop-color="#cfcfcf"/>
+    <stop offset="1" stop-color="#ffffff"/>
+  </linearGradient>
+  <linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#ffffff" stop-opacity="0.35"/>
+    <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="yel" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#fffbb0"/><stop offset=".45" stop-color="#fff04a"/><stop offset="1" stop-color="#f2b400"/>
+  </linearGradient>
+  <radialGradient id="inshadow" cx=".5" cy=".5" r=".5">
+    <stop offset=".75" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.45"/>
+  </radialGradient>
+  <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="6"/></filter>
+</defs>
+  <circle cx="256.0" cy="260.0" r="212" fill="#000" opacity=".35" filter="url(#shadow)"/>
+  <circle cx="256.0" cy="256.0" r="212" fill="url(#rim)" stroke="#2b1606" stroke-opacity=".55" stroke-width="3"/>
+  <circle cx="256.0" cy="256.0" r="197" fill="#3a3a3a" opacity=".45"/>
+  <circle cx="256.0" cy="256.0" r="196" fill="url(#body)"/>
+  <circle cx="256.0" cy="256.0" r="196" fill="url(#inshadow)"/>
+  <path d="M256.0,256.0 L452.0,256.0 A196,196 0 0 1 448.2,294.2 Z" fill="#ffffff" opacity=".07"/><path d="M256.0,256.0 L437.1,331.0 A196,196 0 0 1 419.0,364.9 Z" fill="#ffffff" opacity=".07"/><path d="M256.0,256.0 L394.6,394.6 A196,196 0 0 1 364.9,419.0 Z" fill="#ffffff" opacity=".07"/><path d="M256.0,256.0 L331.0,437.1 A196,196 0 0 1 294.2,448.2 Z" fill="#ffffff" opacity=".07"/><path d="M256.0,256.0 L256.0,452.0 A196,196 0 0 1 217.8,448.2 Z" fill="#ffffff" opacity=".07"/><path d="M256.0,256.0 L181.0,437.1 A196,196 0 0 1 147.1,419.0 Z" fill="#ffffff" opacity=".07"/><path d="M256.0,256.0 L117.4,394.6 A196,196 0 0 1 93.0,364.9 Z" fill="#ffffff" opacity=".07"/><path d="M256.0,256.0 L74.9,331.0 A196,196 0 0 1 63.8,294.2 Z" fill="#ffffff" opacity=".07"/><path d="M256.0,256.0 L60.0,256.0 A196,196 0 0 1 63.8,217.8 Z" fill="#ffffff" opacity=".07"/><path d="M256.0,256.0 L74.9,181.0 A196,196 0 0 1 93.0,147.1 Z" fill="#ffffff" opacity=".07"/><path d="M256.0,256.0 L117.4,117.4 A196,196 0 0 1 147.1,93.0 Z" fill="#ffffff" opacity=".07"/><path d="M256.0,256.0 L181.0,74.9 A196,196 0 0 1 217.8,63.8 Z" fill="#ffffff" opacity=".07"/><path d="M256.0,256.0 L256.0,60.0 A196,196 0 0 1 294.2,63.8 Z" fill="#ffffff" opacity=".07"/><path d="M256.0,256.0 L331.0,74.9 A196,196 0 0 1 364.9,93.0 Z" fill="#ffffff" opacity=".07"/><path d="M256.0,256.0 L394.6,117.4 A196,196 0 0 1 419.0,147.1 Z" fill="#ffffff" opacity=".07"/><path d="M256.0,256.0 L437.1,181.0 A196,196 0 0 1 448.2,217.8 Z" fill="#ffffff" opacity=".07"/><circle cx="256.0" cy="256.0" r="82.3" fill="#000" opacity=".18"/><circle cx="256.0" cy="256.0" r="82.3" fill="none" stroke="#fff" stroke-opacity=".25" stroke-width="3"/><ellipse cx="256.0" cy="148.2" rx="117.6" ry="54.9" fill="url(#gloss)" opacity=".6"/><g transform="translate(256.0,256.0) rotate(0) translate(0,-144) scale(1.15)"><path d="M0,-26 L30,6 L14,6 L14,22 L-14,22 L-14,6 L-30,6 Z" fill="url(#yel)" stroke="#2b1606" stroke-width="7" stroke-linejoin="round" paint-order="stroke"/></g><g transform="translate(256.0,256.0) rotate(90) translate(0,-144) scale(1.15)"><path d="M0,-26 L30,6 L14,6 L14,22 L-14,22 L-14,6 L-30,6 Z" fill="url(#yel)" stroke="#2b1606" stroke-width="7" stroke-linejoin="round" paint-order="stroke"/></g><g transform="translate(256.0,256.0) rotate(180) translate(0,-144) scale(1.15)"><path d="M0,-26 L30,6 L14,6 L14,22 L-14,22 L-14,6 L-30,6 Z" fill="url(#yel)" stroke="#2b1606" stroke-width="7" stroke-linejoin="round" paint-order="stroke"/></g><g transform="translate(256.0,256.0) rotate(270) translate(0,-144) scale(1.15)"><path d="M0,-26 L30,6 L14,6 L14,22 L-14,22 L-14,6 L-30,6 Z" fill="url(#yel)" stroke="#2b1606" stroke-width="7" stroke-linejoin="round" paint-order="stroke"/></g><circle cx="256.0" cy="256.0" r="204" fill="none" stroke="#fff04a" stroke-width="7" opacity=".9"/></svg>

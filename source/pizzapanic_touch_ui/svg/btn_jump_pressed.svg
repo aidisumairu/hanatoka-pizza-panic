@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256"><defs>
+  <radialGradient id="body" cx=".45" cy=".55" r=".75">
+    <stop offset="0" stop-color="#a4c871" stop-opacity="1.0"/>
+    <stop offset=".55" stop-color="#4d9f2f" stop-opacity="1.0"/>
+    <stop offset="1" stop-color="#1a5d11" stop-opacity="1"/>
+  </radialGradient>
+  <linearGradient id="rim" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#bdbdbd"/>
+    <stop offset=".5" stop-color="#cfcfcf"/>
+    <stop offset="1" stop-color="#ffffff"/>
+  </linearGradient>
+  <linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#ffffff" stop-opacity="0.35"/>
+    <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="yel" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#fffbb0"/><stop offset=".45" stop-color="#fff04a"/><stop offset="1" stop-color="#f2b400"/>
+  </linearGradient>
+  <radialGradient id="inshadow" cx=".5" cy=".5" r=".5">
+    <stop offset=".75" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.45"/>
+  </radialGradient>
+  <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="6"/></filter>
+</defs><g transform="translate(128.0,128.0) scale(0.95) translate(-128.0,-128.0)">
+  <circle cx="128.0" cy="132.0" r="107" fill="#000" opacity=".35" filter="url(#shadow)"/>
+  <circle cx="128.0" cy="128.0" r="107" fill="url(#rim)" stroke="#2b1606" stroke-opacity=".55" stroke-width="3"/>
+  <circle cx="128.0" cy="128.0" r="97" fill="#3a3a3a" opacity=".45"/>
+  <circle cx="128.0" cy="128.0" r="96" fill="url(#body)"/>
+  <circle cx="128.0" cy="128.0" r="96" fill="url(#inshadow)"/>
+  <ellipse cx="128.0" cy="81.9" rx="65.3" ry="36.5" fill="url(#gloss)"/><g transform="translate(128.0,131.0) scale(1.05)"><path d="M0,-58 L40,-14 L18,-14 L18,14 L-18,14 L-18,-14 L-40,-14 Z" fill="url(#yel)" stroke="#2b1606" stroke-width="9" stroke-linejoin="round" paint-order="stroke"/><circle cx="-30" cy="50" r="8" fill="#e8e8e8" stroke="#2b1606" stroke-width="5" paint-order="stroke"/><circle cx="30" cy="50" r="8" fill="#e8e8e8" stroke="#2b1606" stroke-width="5" paint-order="stroke"/><path d="M-46,30 L46,30 Q56,30 58,22 L62,22 Q60,42 46,42 L-46,42 Q-60,42 -62,22 L-58,22 Q-56,30 -46,30 Z" fill="#e2462a" stroke="#2b1606" stroke-width="7" stroke-linejoin="round" paint-order="stroke"/></g></g></svg>

@@ -7,6 +7,11 @@
 #include "hanatoka/app/Main.h"
 
 
+namespace hanatoka::embedded
+{
+	std::vector<std::span<const uint8_t>> touchArt();		// source/pizzapanic_touch_ui/svg (hanatoka_embed_touch_art)
+}
+
 namespace
 {
 	hanatoka::pizzapanic::PizzaPanicTitle makeTitle()
@@ -23,6 +28,7 @@ namespace
 			{ "wordlist.txt", "07678096737c0542c0fd9edc0ec16fbddf92f5ad" } }, {
 #include "files-1.02.inc"
 			} });
+		title.mTouchArt = hanatoka::embedded::touchArt();
 		return title;
 	}
 }
